@@ -1,5 +1,7 @@
 # Análisis de Ventas y Segmentación de Clientes E-commerce
 
+URL: https://juapatral-ventas-colombia.streamlit.app/
+
 Este proyecto presenta una solución integral para el análisis de comportamiento transaccional y la segmentación de clientes en un entorno de e-commerce mediante el uso de aprendizaje automático (Machine Learning). La aplicación permite transformar datos transaccionales crudos en grupos estratégicos de clientes utilizando el modelo RFM (Recency, Frequency, Monetary) y el algoritmo de clustering KMeans.
 
 ## Resumen de Resultados
