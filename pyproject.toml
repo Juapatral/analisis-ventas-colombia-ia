@@ -1,0 +1,13 @@
+[project]
+name = "data-science-para-ecommerce"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "matplotlib>=3.10.9",
+    "nbformat>=5.10.4",
+    "pandas>=3.0.3",
+    "plotly>=6.7.0",
+    "scikit-learn>=1.8.0",
+    "streamlit>=1.57.0",
+]

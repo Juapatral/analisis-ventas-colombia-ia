@@ -1,0 +1,8 @@
+# Ambiente y caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Datos de entrada y limpieza intermedia
+data/raw/
+data/cleaned/
